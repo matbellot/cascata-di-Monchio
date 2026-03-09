@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cascata di Monchio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="background"></div>
+
+    <main class="app">
+      <header class="app__header">
+        <h1 class="app__title">Cascata di Monchio</h1>
+        <p class="app__subtitle">
+          Rio Cedrano &mdash; soft background for relaxation and sleeping
+        </p>
+      </header>
+
+      <section class="controls">
+        <button id="playPauseBtn" class="btn" type="button">
+          Play
+        </button>
+
+        <div class="control-group">
+          <label for="volumeSlider">Volume</label>
+          <input
+            type="range"
+            id="volumeSlider"
+            min="0"
+            max="1"
+            step="0.01"
+            value="0.6"
+          />
+        </div>
+
+        <div class="timer">
+          <span>Playing time:</span>
+          <span id="timerDisplay">00:00:00</span>
+        </div>
+      </section>
+
+      <!-- Hidden audio element; controlled via JavaScript -->
+      <audio
+        id="waterfallAudio"
+        src="audio/waterfall.mp3"
+        preload="auto"
+      ></audio>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
